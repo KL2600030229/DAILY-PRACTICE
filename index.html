@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Examination Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Examination Results</h1>
+        <h3>Academic Year 2026 - 2027</h3>
+
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>Roll No</th>
+                    <th>Student Name</th>
+                    <th>English</th>
+                    <th>Mathematics</th>
+                    <th>Physics</th>
+                    <th>Chemistry</th>
+                    <th>Computer Science</th>
+                    <th>Total</th>
+                    <th>Percentage</th>
+                    <th>Result</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody">
+            </tbody>
+        </table>
+
+        <div class="legend">
+            <span class="red-box"></span>
+            Red Highlight = Failed Subject (Below 35)
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
