@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Marks Calculator</title>
+</head>
+<body>
+
+    <h2>Student Marks Calculator</h2>
+
+    <label>Subject 1:</label>
+    <input type="number" id="m1"><br><br>
+
+    <label>Subject 2:</label>
+    <input type="number" id="m2"><br><br>
+
+    <label>Subject 3:</label>
+    <input type="number" id="m3"><br><br>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        var college = "ABC College";
+        let total;
+        const subjects = 3;
+
+        function calculate() {
+
+            let a = Number(document.getElementById("m1").value);
+            let b = Number(document.getElementById("m2").value);
+            let c = Number(document.getElementById("m3").value);
+
+            total = a + b + c;
+
+            let average = total / subjects;
+
+            document.getElementById("result").innerHTML =
+                "College: " + college + "<br>" +
+                "Total Marks: " + total + "<br>" +
+                "Average: " + average.toFixed(2);
+        }
+    </script>
+
+</body>
+</html>

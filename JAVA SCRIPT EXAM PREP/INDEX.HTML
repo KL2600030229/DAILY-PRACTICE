@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Variables and Functions</title>
+</head>
+<body>
+
+    <h2>JavaScript Variables and Functions</h2>
+
+    <p id="result"></p>
+
+    <script>
+        // Variable declaration
+        var a = 10;
+        let b = 20;
+        const c = 30;
+
+        // Function declaration
+        function add(x, y) {
+            return x + y;
+        }
+
+        // Function calling
+        let sum = add(a, b);
+
+        document.getElementById("result").innerHTML =
+            "Var = " + a + "<br>" +
+            "Let = " + b + "<br>" +
+            "Const = " + c + "<br>" +
+            "Sum = " + sum;
+    </script>
+
+</body>
+</html>

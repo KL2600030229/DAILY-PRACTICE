@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital Clock and Events</title>
+</head>
+<body>
+
+    <h2 id="heading">Digital Clock</h2>
+
+    <h3 id="clock"></h3>
+
+    <button onclick="showTime()">Show Current Time</button>
+
+    <br><br>
+
+    <button ondblclick="changeText()">
+        Double Click Me
+    </button>
+
+    <br><br>
+
+    <h3 onmouseover="this.style.color='blue'"
+        onmouseout="this.style.color='black'">
+        Move Mouse Over This Text
+    </h3>
+
+    <br>
+
+    <input type="text"
+           onkeydown="displayKey(event)"
+           placeholder="Press any key">
+
+    <p id="output"></p>
+
+    <script>
+
+        // Date Object
+        function showTime() {
+            let today = new Date();
+
+            document.getElementById("clock").innerHTML =
+                today.toLocaleTimeString();
+        }
+
+        // Double Click Event
+        function changeText() {
+            document.getElementById("heading").innerHTML =
+                "Welcome to JavaScript!";
+        }
+
+        // Keyboard Event
+        function displayKey(event) {
+            document.getElementById("output").innerHTML =
+                "You pressed: " + event.key;
+        }
+
+    </script>
+
+</body>
+</html>

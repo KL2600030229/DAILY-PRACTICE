@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation</title>
+</head>
+<body>
+
+    <h2 id="heading">Welcome</h2>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+
+            // Selecting HTML element
+            let element = document.getElementById("heading");
+
+            // Modifying HTML content
+            element.innerHTML = "Hello JavaScript!";
+
+            // Changing style
+            element.style.color = "blue";
+        }
+    </script>
+
+</body>
+</html>

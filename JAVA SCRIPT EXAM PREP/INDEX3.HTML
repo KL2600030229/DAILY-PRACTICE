@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Events</title>
+</head>
+<body>
+
+    <h2>JavaScript Events</h2>
+
+    <!-- onclick -->
+    <button onclick="alert('Button Clicked!')">
+        Click Me
+    </button>
+
+    <br><br>
+
+    <!-- ondblclick -->
+    <button ondblclick="this.innerHTML='Double Clicked!'">
+        Double Click Me
+    </button>
+
+    <br><br>
+
+    <!-- onmouseover and onmouseout -->
+    <h3 onmouseover="this.style.color='red'"
+        onmouseout="this.style.color='black'">
+        Move Mouse Over Me
+    </h3>
+
+    <br>
+
+    <!-- onkeydown -->
+    <input type="text"
+           onkeydown="showKey(event)"
+           placeholder="Press any key">
+
+    <p id="result"></p>
+
+    <script>
+        function showKey(event) {
+            document.getElementById("result").innerHTML =
+                "Key Pressed: " + event.key;
+        }
+    </script>
+
+</body>
+</html>
